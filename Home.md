@@ -11,3 +11,4 @@ Guido van Hilst
 
 PS the repository is a bit big(500 MB) because I have included the whole threejs javascript code.
 Id did not find a cdn for threejs (complete)
+But all is included to build with VS2013.
