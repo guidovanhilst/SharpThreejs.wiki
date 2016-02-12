@@ -7,6 +7,7 @@ I have made a c# type library(not complete).
 If anyone is interested in making the typelib complete please let me know. :)
 
 Live demo: http://creativecadtechnology.com/threejssharp/
+
 Best regards,
 Guido van Hilst
 
